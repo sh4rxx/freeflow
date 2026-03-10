@@ -1,0 +1,75 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "john_doe",
+      "email": "john@example.com",
+      "password": "hashed_password_1",
+      "created_at": "2023-01-15T12:34:56Z",
+      "profile_image": "https://example.com/images/john_doe.jpg"
+    },
+    {
+      "id": 2,
+      "username": "jane_smith",
+      "email": "jane@example.com",
+      "password": "hashed_password_2",
+      "created_at": "2023-02-18T08:22:45Z",
+      "profile_image": "https://example.com/images/jane_smith.jpg"
+    },
+    {
+      "id": 3,
+      "username": "mike_jones",
+      "email": "mike@example.com",
+      "password": "hashed_password_3",
+      "created_at": "2023-03-10T09:30:00Z",
+      "profile_image": "https://example.com/images/mike_jones.jpg"
+    }
+  ],
+  "ads": [
+    {
+      "id": 1,
+      "title": "Used Laptop for Sale",
+      "description": "A gently used laptop in excellent condition.",
+      "images": [
+        "https://example.com/images/ad1_1.jpg",
+        "https://example.com/images/ad1_2.jpg"
+      ],
+      "author": {
+        "id": 1,
+        "username": "john_doe"
+      },
+      "comments": [
+        {
+          "id": 1,
+          "user_id": 2,
+          "content": "Is this still available?",
+          "likes": 5,
+          "created_at": "2023-03-01T11:12:01Z"
+        },
+        {
+          "id": 2,
+          "user_id": 3,
+          "content": "Can you lower the price?",
+          "likes": 3,
+          "created_at": "2023-03-02T14:20:17Z"
+        }
+      ],
+      "created_at": "2023-02-25T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "title": "Bike for Sale",
+      "description": "A mountain bike in great shape, perfect for trails.",
+      "images": [
+        "https://example.com/images/ad2_1.jpg",
+        "https://example.com/images/ad2_2.jpg"
+      ],
+      "author": {
+        "id": 2,
+        "username": "jane_smith"
+      },
+      "comments": [],
+      "created_at": "2023-03-05T16:30:00Z"
+    }
+  ]
+}
